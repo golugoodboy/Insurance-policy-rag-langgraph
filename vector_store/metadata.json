@@ -1,0 +1,132 @@
+{
+  "text": [
+    "AYUSH Hospital: A healthcare facility wherein medical/surgical treatment is:  carried out by AYUSH Medical Practitioners.",
+    "Cashless Facility: A facility where the Insurer settles the bill directly with:  the network provider.",
+    "Co-payment: A cost-sharing requirement where the insured will bear a specified:  percentage (e.g., 10%) of the admissible claim amount.",
+    "Deductible: A fixed amount the insured must pay before the insurer becomes liable.: ",
+    "Pre-existing Disease (PED): Any condition, ailment, or injury diagnosed by a:  physician within 36 months prior to the first policy issued by the insurer.",
+    "In-patient Hospitalization: We will cover expenses for Room Rent (capped at 2%:  of Sum Insured), Intensive Care Unit (ICU) charges, Nursing, and Surgeon fees, provided hospitalization exceeds 24 hours.",
+    "AYUSH Treatment: Expenses for Ayurveda, Yoga, Unani, Siddha, and Homeopathy:  are covered up to 100% of the Sum Insured if taken in a government-recognized hospital.",
+    "Road Ambulance: Capped at INR 2,500 per hospitalization.: ",
+    "Investigation & Evaluation: Admission primarily for diagnostics or X-rays.: ",
+    "Cosmetic Surgery: Any treatment for \"looks\" unless necessitated by an accident.: ",
+    "Hazardous Sports: Injuries from rock climbing, paragliding, or professional racing.: ",
+    "Breach of Law: Treatment arising from the insured person’s committing a:  criminal offense. SECTION 6: CLAIMS PROCEDURE",
+    "Notification: For planned hospitalization, notify the company 48 hours prior.:  For emergencies, notify within 24 hours of admission.",
+    "Documentation: Submit the Discharge Summary, Final Bill, and Prescriptions:  within 15 days of discharge."
+  ],
+  "metadata": [
+    {
+      "clause_number": "2.1.",
+      "clause_title": "AYUSH Hospital: A healthcare facility wherein medical/surgical treatment is",
+      "section": "Definitions",
+      "coverage_type": "other",
+      "content": " carried out by AYUSH Medical Practitioners.",
+      "page_number": 1
+    },
+    {
+      "clause_number": "2.2.",
+      "clause_title": "Cashless Facility: A facility where the Insurer settles the bill directly with",
+      "section": "Definitions",
+      "coverage_type": "other",
+      "content": " the network provider.",
+      "page_number": 1
+    },
+    {
+      "clause_number": "2.3.",
+      "clause_title": "Co-payment: A cost-sharing requirement where the insured will bear a specified",
+      "section": "Definitions",
+      "coverage_type": "other",
+      "content": " percentage (e.g., 10%) of the admissible claim amount.",
+      "page_number": 1
+    },
+    {
+      "clause_number": "2.4.",
+      "clause_title": "Deductible: A fixed amount the insured must pay before the insurer becomes liable.",
+      "section": "Definitions",
+      "coverage_type": "other",
+      "content": "",
+      "page_number": 1
+    },
+    {
+      "clause_number": "2.5.",
+      "clause_title": "Pre-existing Disease (PED): Any condition, ailment, or injury diagnosed by a",
+      "section": "Definitions",
+      "coverage_type": "other",
+      "content": " physician within 36 months prior to the first policy issued by the insurer.",
+      "page_number": 1
+    },
+    {
+      "clause_number": "3.1.",
+      "clause_title": "In-patient Hospitalization: We will cover expenses for Room Rent (capped at 2%",
+      "section": "Coverage",
+      "coverage_type": "coverage",
+      "content": " of Sum Insured), Intensive Care Unit (ICU) charges, Nursing, and Surgeon fees, provided hospitalization exceeds 24 hours.",
+      "page_number": 1
+    },
+    {
+      "clause_number": "3.3.",
+      "clause_title": "AYUSH Treatment: Expenses for Ayurveda, Yoga, Unani, Siddha, and Homeopathy",
+      "section": "Coverage",
+      "coverage_type": "coverage",
+      "content": " are covered up to 100% of the Sum Insured if taken in a government-recognized hospital.",
+      "page_number": 2
+    },
+    {
+      "clause_number": "3.4.",
+      "clause_title": "Road Ambulance: Capped at INR 2,500 per hospitalization.",
+      "section": "Coverage",
+      "coverage_type": "coverage",
+      "content": "",
+      "page_number": 2
+    },
+    {
+      "clause_number": "5.1.",
+      "clause_title": "Investigation & Evaluation: Admission primarily for diagnostics or X-rays.",
+      "section": "Exclusions",
+      "coverage_type": "exclusion",
+      "content": "",
+      "page_number": 2
+    },
+    {
+      "clause_number": "5.2.",
+      "clause_title": "Cosmetic Surgery: Any treatment for \"looks\" unless necessitated by an accident.",
+      "section": "Exclusions",
+      "coverage_type": "exclusion",
+      "content": "",
+      "page_number": 2
+    },
+    {
+      "clause_number": "5.3.",
+      "clause_title": "Hazardous Sports: Injuries from rock climbing, paragliding, or professional racing.",
+      "section": "Exclusions",
+      "coverage_type": "exclusion",
+      "content": "",
+      "page_number": 2
+    },
+    {
+      "clause_number": "5.4.",
+      "clause_title": "Breach of Law: Treatment arising from the insured person’s committing a",
+      "section": "Exclusions",
+      "coverage_type": "exclusion",
+      "content": " criminal offense. SECTION 6: CLAIMS PROCEDURE",
+      "page_number": 2
+    },
+    {
+      "clause_number": "6.1.",
+      "clause_title": "Notification: For planned hospitalization, notify the company 48 hours prior.",
+      "section": "Exclusions",
+      "coverage_type": "exclusion",
+      "content": " For emergencies, notify within 24 hours of admission.",
+      "page_number": 2
+    },
+    {
+      "clause_number": "6.2.",
+      "clause_title": "Documentation: Submit the Discharge Summary, Final Bill, and Prescriptions",
+      "section": "Exclusions",
+      "coverage_type": "exclusion",
+      "content": " within 15 days of discharge.",
+      "page_number": 2
+    }
+  ]
+}
